@@ -1,0 +1,17 @@
+{
+    "contact": {
+        "firstName": "Pragya",
+        "lastName": "Guring",
+        "dateOfBirth": "2005-01-01",
+        "email": "pragya.doe@example.com",
+        "phone": "9876543212",
+        "address": "ThuloBhyarang",
+        "city": "Kathmandu",
+        "state": "Bagmati",
+        "postal": "12345",
+        "country": "Nepal"
+    },
+    "contactEdit": {
+        "firstName": "Priya"
+    }
+}
